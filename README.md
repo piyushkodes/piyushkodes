@@ -1,22 +1,21 @@
-# Hi 👋, I'm Piyush Kumar
+# Hi, I'm Piyush Kumar
 
-🎓 B.Tech Computer Science & Engineering Student at Bennett University
-
-I'm passionate about Machine Learning, Artificial Intelligence, Cloud Computing, and Software Development. I enjoy building practical projects, exploring new technologies, and continuously improving my development skills.
+Computer Science undergraduate at Bennett University with a strong interest in Machine Learning, Artificial Intelligence, Cloud Computing, and Software Development. I enjoy building practical projects, learning new technologies, and continuously improving my technical skills.
 
 ---
 
-## 🚀 About Me
+## About Me
 
-- 🌱 Currently learning Docker
-- ☁️ AWS Academy Certified (Cloud Foundations & Cloud Security)
-- 🤖 Interested in AI, Machine Learning, and Cloud Computing
-- 🎨 Exploring UI/UX Design with Figma
-- 💻 Building real-world software projects
+- B.Tech Computer Science & Engineering student at Bennett University
+- AWS Academy Certified (Cloud Foundations & Cloud Security)
+- Hands-on experience with AWS Learner Lab
+- Interested in Machine Learning, Artificial Intelligence, and Cloud Computing
+- Currently learning Docker 
+- Exploring UI/UX Design with Figma
 
 ---
 
-## 💻 Tech Stack
+## Technical Skills
 
 ### Programming Languages
 - C++
@@ -28,21 +27,32 @@ I'm passionate about Machine Learning, Artificial Intelligence, Cloud Computing,
 - Pandas
 - Matplotlib
 - Scikit-learn
+- Data Preprocessing
+- Feature Engineering
+- Linear Regression
 
 ### Cloud
-- AWS (EC2, S3, IAM, RDS, VPC, Security Groups)
+- AWS EC2
+- AWS S3
+- IAM
+- RDS
+- VPC
+- Security Groups
 - AWS Learner Lab
 
 ### AI Tools
 - ChatGPT
 - Claude
 - GitHub Copilot
+- Prompt Engineering
 
 ### UI/UX
 - Figma
 - Canva
+- Wireframing
+- Prototyping
 
-### Tools
+### Developer Tools
 - Git
 - GitHub
 - VS Code
@@ -50,37 +60,47 @@ I'm passionate about Machine Learning, Artificial Intelligence, Cloud Computing,
 
 ---
 
-## 📂 Featured Projects
+## Featured Projects
 
-- 🤖 AI Teaching Assistant *(Work in Progress)*
-- 🎬 Movie Recommendation System *(Work in Progress)*
-- 📊 Insurance Cost Prediction
-- 🚗 Ford Car Price Prediction
-- ❤️ Heart Disease Analysis
+### AI Teaching Assistant *(Work in Progress)*
+An AI-powered learning assistant designed to generate notes, quizzes, personalized study plans, and support PDF-based learning.
+
+### Movie Recommendation System *(Work in Progress)*
+A recommendation system that suggests movies based on user preferences using content-based filtering techniques.
+
+### Insurance Cost Prediction
+Machine learning project for predicting insurance costs using Linear Regression.
+
+### Ford Car Price Prediction
+Machine learning project for predicting used car prices using regression techniques.
+
+### Heart Disease Analysis
+Exploratory data analysis and predictive machine learning on healthcare datasets.
 
 ---
 
-## 📜 Certifications
+## Certifications
 
 - AWS Academy Cloud Foundations
 - AWS Academy Cloud Security Foundations
 
 ---
 
-## 📚 Currently Learning
+## Currently Learning
 
 - Docker
 - Advanced Machine Learning
 
 ---
 
-## 🎯 Areas of Interest
+## Areas of Interest
 
 - Artificial Intelligence
 - Machine Learning
 - Cloud Computing
 - Software Development
+- UI/UX Design
 
 ---
 
-⭐ Thanks for visiting my profile!
+Thank you for visiting my profile.
