@@ -1,16 +1,86 @@
-## Hi there 👋
+# Hi 👋, I'm Piyush Kumar
 
-<!--
-**piyushkodes/piyushkodes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science & Engineering Student at Bennett University
 
-Here are some ideas to get you started:
+I'm passionate about Machine Learning, Artificial Intelligence, Cloud Computing, and Software Development. I enjoy building practical projects, exploring new technologies, and continuously improving my development skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+
+- 🌱 Currently learning Docker
+- ☁️ AWS Academy Certified (Cloud Foundations & Cloud Security)
+- 🤖 Interested in AI, Machine Learning, and Cloud Computing
+- 🎨 Exploring UI/UX Design with Figma
+- 💻 Building real-world software projects
+
+---
+
+## 💻 Tech Stack
+
+### Programming Languages
+- C++
+- Java
+- Python
+
+### Machine Learning
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+
+### Cloud
+- AWS (EC2, S3, IAM, RDS, VPC, Security Groups)
+- AWS Learner Lab
+
+### AI Tools
+- ChatGPT
+- Claude
+- GitHub Copilot
+
+### UI/UX
+- Figma
+- Canva
+
+### Tools
+- Git
+- GitHub
+- VS Code
+- Jupyter Notebook
+
+---
+
+## 📂 Featured Projects
+
+- 🤖 AI Teaching Assistant *(Work in Progress)*
+- 🎬 Movie Recommendation System *(Work in Progress)*
+- 📊 Insurance Cost Prediction
+- 🚗 Ford Car Price Prediction
+- ❤️ Heart Disease Analysis
+
+---
+
+## 📜 Certifications
+
+- AWS Academy Cloud Foundations
+- AWS Academy Cloud Security Foundations
+
+---
+
+## 📚 Currently Learning
+
+- Docker
+- Advanced Machine Learning
+
+---
+
+## 🎯 Areas of Interest
+
+- Artificial Intelligence
+- Machine Learning
+- Cloud Computing
+- Software Development
+
+---
+
+⭐ Thanks for visiting my profile!
