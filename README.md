@@ -67,11 +67,17 @@ https://piyushbth123.wixsite.com/piyushkodes
 
 ## Featured Projects
 
-### AI Teaching Assistant *(Work in Progress)*
-An AI-powered learning assistant designed to generate notes, quizzes, personalized study plans, and support PDF-based learning.
+### AI Video Assistant⁠ 
+•Built an AI-powered application for video transcription, summarization, and conversational Q&A using RAG.
+•Integrated Whisper, Sarvam STT, and FAISS for speech-to-text and semantic retrieval.
+•Implemented AI-driven summary generation, action item extraction, and key decision identification.
+•Tech: Python, Streamlit, LangChain, FAISS, Mistral API, Whisper, Sarvam STT
 
 ### Movie Recommendation System *(Work in Progress)*
-A recommendation system that suggests movies based on user preferences using content-based filtering techniques.
+•Developed a content-based movie recommendation system that provides personalized movie suggestions based on user preferences and similarity techniques.
+•Implemented movie search, recommendation, ratings, and watchlist features.
+•Tech: Python, FastAPI, SQLite, NumPy, Pandas, Scikit-learn, TensorFlow, React, Tailwind CSS
+
 
 ### Insurance Cost Prediction
 Machine learning project for predicting insurance costs using Linear Regression.
